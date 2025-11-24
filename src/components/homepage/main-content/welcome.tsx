@@ -1,5 +1,5 @@
 import {View, Text, Pressable, Image} from "react-native";
-import libraryImage from "@/assets/libraryImage.svg"
+import libraryImage from "@/assets/libraryImage.png"
 
 
 export default function Welcome(){

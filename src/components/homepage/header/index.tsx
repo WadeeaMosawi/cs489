@@ -1,4 +1,4 @@
-import {View,Image,Text} from "react-native"
+import {View,Text} from "react-native"
 import { Feather } from "@expo/vector-icons";
 
 export default function Header(){
